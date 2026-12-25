@@ -1,0 +1,181 @@
+:root {
+  --granite: #3d4249;
+  --granite-dark: #23272c;
+  --creek: #4a6d63;
+  --stone: #f2efe9;
+  --paper: #fbfaf7;
+  --ink: #24262a;
+  --muted: #6a6f77;
+  --line: #ddd8ce;
+  --measure: 68ch;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+a { color: var(--creek); }
+img { max-width: 100%; height: auto; }
+
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: 1rem; top: 1rem; background: #fff; padding: .5rem 1rem; z-index: 10; }
+:focus-visible { outline: 2px solid var(--creek); outline-offset: 3px; }
+
+.site-header {
+  display: flex; flex-wrap: wrap; gap: 1rem 2rem; align-items: baseline;
+  padding: 1.25rem 1.5rem; border-bottom: 1px solid var(--line);
+}
+.wordmark { display: inline-block; line-height: 0; }
+.wordmark img { height: 48px; width: auto; display: block; }
+@media (max-width: 600px) {
+  .wordmark img { height: 40px; }
+}
+.site-header nav { display: flex; gap: 1.25rem; flex-wrap: wrap; }
+.site-header nav a { color: var(--granite); text-decoration: none; }
+.site-header nav a:hover { text-decoration: underline; }
+.header-actions { margin-left: auto; display: flex; gap: 1rem; align-items: center; }
+.phone { color: var(--granite); text-decoration: none; }
+
+.btn {
+  display: inline-block; background: var(--creek); color: #fff;
+  padding: .55rem 1.1rem; border-radius: 2px; text-decoration: none;
+  font-family: system-ui, sans-serif; font-size: .95rem;
+}
+.btn:hover { background: #3d5b52; }
+.btn-lg { padding: .8rem 1.6rem; font-size: 1.05rem; }
+
+.hero { padding: 4rem 1.5rem 3rem; max-width: var(--measure); }
+.hero h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.1; margin: 0 0 .75rem; }
+.hero p { color: var(--muted); margin: 0 0 1.75rem; }
+
+.home-hero {
+  position: relative;
+  min-height: clamp(380px, 58vh, 620px);
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  isolation: isolate;
+}
+.home-hero-img { object-fit: cover; object-position: center; z-index: 0; }
+.home-hero::after {
+  content: ''; position: absolute; inset: 0; z-index: 1;
+  background: linear-gradient(180deg, rgba(20,22,26,.15) 0%, rgba(20,22,26,.75) 100%);
+}
+.home-hero-content {
+  position: relative; z-index: 2;
+  padding: 2.5rem 1.5rem 2.75rem;
+  max-width: 860px; width: 100%;
+  margin: 0 auto;
+  color: #fff;
+}
+.home-hero-content h1 {
+  color: #fff;
+  font-size: clamp(2rem, 5vw, 3.1rem);
+  line-height: 1.1; margin: 0 0 .75rem;
+  text-shadow: 0 1px 2px rgba(0,0,0,.35);
+}
+.home-hero-content p {
+  color: rgba(255,255,255,.92);
+  margin: 0 0 1.75rem;
+  font-size: 1.1rem;
+  text-shadow: 0 1px 2px rgba(0,0,0,.35);
+}
+
+.cabin-grid {
+  display: grid; gap: 1px; background: var(--line);
+  border-block: 1px solid var(--line);
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+.cabin-card {
+  background: var(--stone);
+  display: flex; flex-direction: column;
+  text-decoration: none; color: var(--ink);
+}
+.cabin-card:hover { background: #eae6dd; }
+.cabin-card-img {
+  width: 100%; height: auto; display: block;
+  aspect-ratio: 3 / 2; object-fit: cover;
+}
+.cabin-card-text {
+  display: flex; flex-direction: column; gap: .35rem;
+  padding: 1.25rem 1.5rem 1.5rem;
+}
+.cabin-name { font-size: 1.15rem; font-weight: 700; }
+.cabin-rate { color: var(--muted); font-size: .95rem; }
+
+.home-feature {
+  max-width: 1100px;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+}
+.home-feature-text h2 { font-size: clamp(1.5rem, 3vw, 2rem); margin: 0 0 .5rem; }
+.home-feature-text p { color: var(--muted); margin: 0 0 1.25rem; }
+.home-feature-images { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
+.home-feature-img { width: 100%; height: auto; display: block; border-radius: 2px; }
+@media (max-width: 700px) {
+  .home-feature { grid-template-columns: 1fr; }
+}
+
+.prose { max-width: var(--measure); padding: 2.5rem 1.5rem; margin: 0 auto; }
+.prose h1 { font-size: clamp(1.9rem, 4vw, 2.5rem); line-height: 1.15; }
+.prose h2 { font-size: 1.5rem; margin-top: 2.5rem; }
+.prose h3 { font-size: 1.2rem; margin-top: 1.75rem; }
+.prose li { margin-bottom: .4rem; }
+.rate { color: var(--muted); font-style: italic; }
+
+.faq details {
+  border-top: 1px solid var(--line); padding: .9rem 0;
+}
+.faq summary { cursor: pointer; font-weight: 700; }
+.post-list { list-style: none; padding: 0; }
+.post-list li { border-top: 1px solid var(--line); padding: 1.1rem 0; }
+.post-list p { color: var(--muted); margin: .3rem 0 0; font-size: .95rem; }
+
+.site-footer {
+  display: grid; gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  background: var(--granite-dark); color: #cfd3d8;
+  padding: 3rem 1.5rem; margin-top: 4rem;
+  font-family: system-ui, sans-serif; font-size: .95rem;
+}
+.site-footer a { color: #cfd3d8; display: block; margin-bottom: .35rem; }
+.footer-name, .footer-head { color: #fff; font-weight: 700; margin: 0 0 .5rem; }
+.copyright { grid-column: 1 / -1; color: #8b9199; margin: 0; }
+
+.gallery { max-width: 1100px; margin: 2rem auto 0; padding: 0 1.5rem; }
+/* Portrait or landscape — show the whole frame, cap vertical dominance
+   at ~72vh so a tall hero doesn't push the content off-screen. */
+.gallery-hero { display: flex; justify-content: center; margin: 0 0 1rem; }
+.gallery-hero img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 72vh;
+  display: block;
+  border-radius: 2px;
+}
+/* CSS columns give us masonry-style flow so portrait and landscape shots
+   stack cleanly without the row-height raggedness of a CSS grid. Images
+   render at natural aspect ratio — no cropping. */
+.gallery-grid {
+  columns: 240px;
+  column-gap: 1rem;
+}
+.gallery-grid figure {
+  margin: 0 0 1rem;
+  break-inside: avoid;
+}
+.gallery-grid img { width: 100%; height: auto; display: block; border-radius: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}

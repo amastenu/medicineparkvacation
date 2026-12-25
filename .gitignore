@@ -1,0 +1,9 @@
+node_modules
+.next
+.vercel
+
+# macOS metadata
+.DS_Store
+
+# Camera originals stay local, never committed
+photos-source/
