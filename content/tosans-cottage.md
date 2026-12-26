@@ -1,5 +1,5 @@
 ---
-title: "Tosan's Cottage | Best Place to Stay in Medicine Park"
+title: "Tossan's Cottage | Best Place to Stay in Medicine Park"
 description: "Experience the best stay in Medicine Park at Tosan\u2019s Cottage. A peaceful 3-bedroom cabin with amazing views, premium amenities, and ultimate relaxation."
 slug: "/tosans-cottage/"
 date: "2021-01-24"

@@ -10,9 +10,7 @@ type: "page"
 
 Looking for the perfect getaway surrounded by nature’s beauty? Our cabins in Medicine Park offer the ideal escape where comfort meets adventure. Each cabin is thoughtfully designed to provide a cozy, private retreat just minutes from the Wichita Mountains and Medicine Creek.
 
-Whether you’re planning a romantic weekend, a family trip, or a quiet solo break, these rentals let you unwind in style while staying close to scenic trails, local dining, and small-town charm. Experience the magic of [Medicine Park](https://medicineparkvacation.com/medicine-park/) with a stay that feels like home, only better. Your next unforgettable escape starts here. The following are our four featured cabins:
-
-[Call Us Today +(405) 470-9361](tel:(405)%20470-9361)
+Whether you’re planning a romantic weekend, a family trip, or a quiet solo break, these rentals let you unwind in style while staying close to scenic trails, local dining, and small-town charm. Experience the magic of [Medicine Park](https://medicineparkvacation.com/medicine-park/) with a stay that feels like home, only better. Your next unforgettable escape starts here.
 
 ### Mountain Lake View Inn
 
@@ -21,9 +19,6 @@ If you’re searching for Medicine Park cottages that truly capture the beauty o
 ### Tosan’s Cottage
 
 Just a block from downtown, [Tosan’s Cottage](https://medicineparkvacation.com/tosans-cottage/) offers a perfect blend of comfort and scenery for those seeking memorable Medicine Park lodging. Surrounded by panoramic mountain views, including Mount Olive and Mount Scott, it’s the kind of place where every window frames a photo-worthy view. This spacious three-bedroom, two-bath cabin features queen memory foam beds, spa-like bathrooms, and a fully equipped modern kitchen. Enjoy quiet evenings by the fireplace, relax in the hammock, or capture Instagram-worthy moments with the ponies next door.
-
-[Explore more](tel:(405)%20470-9361)
-[Try Now](tel:(405)%20470-9361)
 
 ### Alys Oasis
 
